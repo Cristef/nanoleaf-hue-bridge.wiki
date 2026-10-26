@@ -44,7 +44,9 @@ Services start automatically with Debian. Enable host or VM/container autostart 
 
 ## Home Assistant
 
-Install the [separate integration](https://github.com/Cristef/nanoleaf-hue-bridge-ha) through a HACS custom repository. Create a dedicated token in **Setup → Home Assistant integration**, then enter the bridge URL and token in Home Assistant. Use the IP address when `.local` does not resolve across VLANs.
+In HACS, search for **Nanoleaf Hue Bridge**, download the integration and restart Home Assistant. Then go to **Settings → Devices & services → Add integration** and search for **Nanoleaf Hue Bridge**. The [integration README](https://github.com/Cristef/nanoleaf-hue-bridge-ha#install-with-hacs) also covers alternative installation methods.
+
+Create a dedicated token in **Setup → Home Assistant integration**, then enter the bridge URL and token in Home Assistant. Use the IP address when `.local` does not resolve across VLANs.
 
 ## Updates
 
